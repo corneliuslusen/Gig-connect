@@ -1,6 +1,28 @@
 {
-  "name":"gigconnect-mobile","version":"0.1.0","private":true,"main":"node_modules/expo/AppEntry.js",
-  "scripts":{"start":"expo start","android":"expo start --android"},
-  "dependencies":{"expo":"~52.0.0","expo-status-bar":"~2.0.0","react":"18.3.1","react-native":"0.76.5"},
-  "devDependencies":{"@types/react":"~18.3.12","typescript":"~5.3.3"}
+  "name": "gigconnect-backend-starter",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "tsx watch src/server.ts",
+    "build": "tsc",
+    "start": "node dist/server.js",
+    "db:generate": "prisma generate",
+    "db:migrate": "prisma migrate dev"
+  },
+  "dependencies": {
+    "@prisma/client": "^6.0.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.0",
+    "helmet": "^8.0.0",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.17",
+    "@types/express": "^5.0.0",
+    "@types/node": "^22.7.4",
+    "prisma": "^6.0.0",
+    "tsx": "^4.19.1",
+    "typescript": "^5.6.2"
+  }
 }
